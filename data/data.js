@@ -1,5 +1,5 @@
 window.BG_DATA = {
-  "updated_utc": "2026-11-28T22:48:43Z",
+  "updated_utc": "2026-11-28T22:53:44Z",
   "live": true,
   "phase": "evaluation",
   "kill_file": false,
