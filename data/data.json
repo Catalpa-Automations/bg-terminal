@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-11-29T04:58:46Z",
+  "updated_utc": "2026-11-29T05:04:13Z",
   "live": true,
   "phase": "evaluation",
   "kill_file": false,
-  "summary_age_s": 11,
+  "summary_age_s": 76,
   "mode": "LIVE",
   "trade_allowed": true,
   "orb_error": null,
