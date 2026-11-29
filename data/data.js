@@ -1,9 +1,9 @@
 window.BG_DATA = {
-  "updated_utc": "2026-11-29T12:18:45Z",
+  "updated_utc": "2026-11-29T12:23:44Z",
   "live": true,
   "phase": "evaluation",
   "kill_file": false,
-  "summary_age_s": 10,
+  "summary_age_s": 16,
   "mode": "LIVE",
   "trade_allowed": true,
   "orb_error": null,
