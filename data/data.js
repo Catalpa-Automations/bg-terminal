@@ -1,9 +1,9 @@
 window.BG_DATA = {
-  "updated_utc": "2026-12-01T13:53:51Z",
+  "updated_utc": "2026-12-01T13:58:47Z",
   "live": true,
   "phase": "evaluation",
   "kill_file": false,
-  "summary_age_s": 136085,
+  "summary_age_s": 136381,
   "mode": "LIVE",
   "trade_allowed": true,
   "orb_error": null,
@@ -362,10 +362,10 @@ window.BG_DATA = {
     }
   },
   "watchdog_last": {
-    "utc": "2026-12-01T13:53:39Z",
+    "utc": "2026-12-01T13:57:51Z",
     "event": "skip_stale_status",
     "status": [
-      136072.80692243576,
+      136324.56296110153,
       true
     ]
   },
