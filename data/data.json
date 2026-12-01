@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-01T07:13:51Z",
+  "updated_utc": "2026-12-01T07:18:47Z",
   "live": true,
   "phase": "evaluation",
   "kill_file": false,
-  "summary_age_s": 112085,
+  "summary_age_s": 112381,
   "mode": "LIVE",
   "trade_allowed": true,
   "orb_error": null,
@@ -362,10 +362,10 @@
     }
   },
   "watchdog_last": {
-    "utc": "2026-12-01T07:13:38Z",
+    "utc": "2026-12-01T07:17:38Z",
     "event": "skip_stale_status",
     "status": [
-      112071.8063185215,
+      112311.50583982468,
       true
     ]
   },
